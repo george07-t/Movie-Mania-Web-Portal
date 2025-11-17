@@ -1,0 +1,30 @@
+{
+  "recommendations": [
+    "Ensure your Movie Mania API is running on http://localhost:8000 before starting the frontend",
+    "After npm install, run 'npm run dev' to start the development server",
+    "The chat interface will automatically connect to your API and restore previous sessions",
+    "Try example queries like 'Recommend a sci-fi movie' or 'What are the top rated movies?'",
+    "Session data is stored in browser localStorage for persistence across page refreshes"
+  ],
+  "ports": {
+    "api": 8000,
+    "frontend": 3000
+  },
+  "features": {
+    "session_management": true,
+    "message_persistence": true,
+    "rate_limiting": true,
+    "error_handling": true,
+    "markdown_support": true,
+    "mobile_responsive": true
+  },
+  "stack": {
+    "framework": "Next.js 14",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS",
+    "state": "Zustand",
+    "http": "Axios",
+    "icons": "lucide-react",
+    "markdown": "react-markdown"
+  }
+}
